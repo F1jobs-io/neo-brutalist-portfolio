@@ -1,0 +1,27 @@
+{
+  "heading": "ABOUT",
+  "paragraphs": [
+    {
+      "text": "Highly motivated full-stack developer with {yearsExp} of hands-on experience building web applications from the ground up. I've contributed to projects across {industries}, delivering solutions that serve thousands of users daily.",
+      "highlights": [
+        { "text": "5+ years", "color": "yellow", "key": "yearsExp" },
+        { "text": "fintech, healthcare, and e-commerce", "color": "pink", "key": "industries" }
+      ]
+    },
+    {
+      "text": "My approach combines {approach1} with {approach2}. I believe in writing code that is not only functional but also maintainable and scalable.",
+      "highlights": [
+        { "text": "clean architecture principles", "color": "cyan", "key": "approach1" },
+        { "text": "modern DevOps practices", "color": "green", "key": "approach2" }
+      ]
+    },
+    {
+      "text": "I bring a unique blend of {blend1}, {blend2}, and a genuine enthusiasm for {blend3}.",
+      "highlights": [
+        { "text": "technical expertise", "color": "yellow", "key": "blend1" },
+        { "text": "collaborative leadership", "color": "green", "key": "blend2" },
+        { "text": "building impactful software solutions", "color": "cyan", "key": "blend3" }
+      ]
+    }
+  ]
+}

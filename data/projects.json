@@ -1,0 +1,33 @@
+{
+  "heading": "Projects",
+  "projects": [
+    {
+      "name": "CloudDash",
+      "description": "A real-time cloud infrastructure monitoring dashboard with alerting, cost analysis, and automated scaling recommendations.",
+      "technologies": ["React", "TypeScript", "Node.js", "PostgreSQL", "AWS", "WebSockets"],
+      "liveUrl": "https://example.com/clouddash",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "name": "DevConnect",
+      "description": "A developer networking platform with real-time messaging, code sharing, and project collaboration features.",
+      "technologies": ["Next.js", "Prisma", "Redis", "Socket.io", "Tailwind CSS"],
+      "liveUrl": "https://example.com/devconnect",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "name": "TaskForge",
+      "description": "An AI-powered project management tool that automatically categorizes tasks, estimates effort, and suggests team assignments.",
+      "technologies": ["React", "Python", "FastAPI", "OpenAI", "Docker", "MongoDB"],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/"
+    },
+    {
+      "name": "FinTrack",
+      "description": "Personal finance tracker with bank integration, automated categorization, and interactive spending analytics.",
+      "technologies": ["Vue.js", "Express", "PostgreSQL", "Plaid API", "Chart.js"],
+      "liveUrl": "https://example.com/fintrack",
+      "githubUrl": "https://github.com/"
+    }
+  ]
+}

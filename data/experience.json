@@ -1,0 +1,47 @@
+{
+  "heading": "My Journey",
+  "positions": [
+    {
+      "title": "Senior Full-Stack Developer",
+      "company": "TechCorp Inc.",
+      "startDate": "Jan 2022",
+      "endDate": "Present",
+      "description": "Leading the frontend architecture team, building microservices with Node.js and TypeScript, and mentoring junior developers. Architected a real-time analytics dashboard serving 50K+ daily users.",
+      "location": "San Francisco, CA",
+      "achievements": [
+        "Reduced page load time by 40% through code splitting and lazy loading",
+        "Designed and implemented a microservices architecture handling 10M+ requests/day",
+        "Led migration from monolith to microservices, reducing deployment time by 60%"
+      ],
+      "technologies": ["TypeScript", "React", "Node.js", "PostgreSQL", "AWS", "Docker", "Kubernetes"]
+    },
+    {
+      "title": "Full-Stack Developer",
+      "company": "StartupXYZ",
+      "startDate": "Jun 2020",
+      "endDate": "Dec 2021",
+      "description": "Core team member building a SaaS platform from the ground up. Implemented real-time collaboration features, payment processing, and automated CI/CD pipelines.",
+      "location": "Remote",
+      "achievements": [
+        "Built real-time collaboration engine using WebSockets and Redis pub/sub",
+        "Integrated Stripe payment processing handling $2M+ in transactions",
+        "Set up CI/CD pipeline reducing deployment cycles from days to hours"
+      ],
+      "technologies": ["JavaScript", "React", "Express", "MongoDB", "Redis", "Stripe", "GitHub Actions"]
+    },
+    {
+      "title": "Junior Developer",
+      "company": "Digital Agency Co.",
+      "startDate": "Aug 2019",
+      "endDate": "May 2020",
+      "description": "Developed responsive web applications for clients across various industries. Collaborated with design teams to translate Figma mockups into pixel-perfect interfaces.",
+      "location": "New York, NY",
+      "achievements": [
+        "Delivered 12+ client projects on time and within budget",
+        "Implemented accessibility standards achieving WCAG 2.1 AA compliance",
+        "Created reusable component library reducing development time by 30%"
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Firebase"]
+    }
+  ]
+}

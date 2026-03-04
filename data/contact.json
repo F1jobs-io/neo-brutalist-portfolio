@@ -1,0 +1,26 @@
+{
+  "heading": "GET IN TOUCH",
+  "subheading": "Let's build something amazing together",
+  "links": [
+    {
+      "icon": "fab fa-linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/",
+      "color": "#66d9ef"
+    },
+    {
+      "icon": "fab fa-github",
+      "label": "GitHub",
+      "url": "https://github.com/",
+      "color": "#ffd93d"
+    },
+    {
+      "icon": "fab fa-stack-overflow",
+      "label": "Stack Overflow",
+      "url": "https://stackoverflow.com/",
+      "color": "#ff6b9d"
+    }
+  ],
+  "email": "alex@example.com",
+  "availability": "Open to opportunities"
+}

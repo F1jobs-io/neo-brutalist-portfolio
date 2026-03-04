@@ -1,0 +1,14 @@
+{
+  "siteName": "Alex Morgan | Full-Stack Developer",
+  "theme": "light",
+  "loaderInitials": ["A", "M"],
+  "metaDescription": "Full-Stack Developer specializing in React, Node.js, and cloud technologies. Building elegant solutions to complex problems.",
+  "metaKeywords": "Full-Stack Developer, Software Engineer, React, Node.js, TypeScript, Cloud",
+  "progressCheckpoints": [
+    { "id": "hero", "label": "Home" },
+    { "id": "about", "label": "About" },
+    { "id": "experience", "label": "Journey" },
+    { "id": "skills", "label": "Skills" },
+    { "id": "contact", "label": "Contact" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "brandName": "ALEX MORGAN",
+  "brandTitle": "Full-Stack Developer",
+  "navLinks": [
+    { "label": "Home", "href": "#hero" },
+    { "label": "About", "href": "#about" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Skills", "href": "#skills" }
+  ],
+  "socialLinks": [
+    { "icon": "fab fa-github", "url": "https://github.com/", "label": "GitHub" },
+    { "icon": "fab fa-linkedin", "url": "https://linkedin.com/in/", "label": "LinkedIn" },
+    { "icon": "fab fa-stack-overflow", "url": "https://stackoverflow.com/", "label": "Stack Overflow" },
+    { "icon": "fas fa-envelope", "url": "mailto:alex@example.com", "label": "Email" }
+  ],
+  "copyright": "Alex Morgan",
+  "year": "2026"
+}

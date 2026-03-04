@@ -1,0 +1,110 @@
+{
+  "heading": "SKILLS",
+  "categories": [
+    {
+      "name": "Frontend",
+      "icon": "fab fa-react",
+      "items": [
+        { "name": "React.js", "icon": "fab fa-react" },
+        { "name": "Next.js", "icon": "fas fa-server" },
+        { "name": "TypeScript", "icon": "fab fa-js" },
+        { "name": "Tailwind CSS", "icon": "fab fa-css3" },
+        { "name": "Redux", "icon": "fas fa-database" },
+        { "name": "Vue.js", "icon": "fab fa-vuejs" },
+        { "name": "HTML5", "icon": "fab fa-html5" },
+        { "name": "SCSS", "icon": "fab fa-sass" }
+      ]
+    },
+    {
+      "name": "Languages",
+      "icon": "fas fa-code",
+      "items": [
+        { "name": "TypeScript", "icon": "fab fa-js" },
+        { "name": "JavaScript", "icon": "fab fa-js" },
+        { "name": "Python", "icon": "fab fa-python" },
+        { "name": "Go", "icon": "fas fa-code" },
+        { "name": "SQL", "icon": "fas fa-database" },
+        { "name": "Rust", "icon": "fas fa-cog" },
+        { "name": "HTML", "icon": "fab fa-html5" },
+        { "name": "CSS", "icon": "fab fa-css3" }
+      ]
+    },
+    {
+      "name": "Backend",
+      "icon": "fab fa-node",
+      "items": [
+        { "name": "Node.js", "icon": "fab fa-node-js" },
+        { "name": "Express.js", "icon": "fas fa-server" },
+        { "name": "FastAPI", "icon": "fab fa-python" },
+        { "name": "Django", "icon": "fab fa-python" },
+        { "name": "GraphQL", "icon": "fas fa-project-diagram" },
+        { "name": "REST APIs", "icon": "fas fa-exchange-alt" },
+        { "name": "gRPC", "icon": "fas fa-network-wired" },
+        { "name": "WebSockets", "icon": "fas fa-plug" }
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "icon": "fas fa-cloud",
+      "items": [
+        { "name": "AWS", "icon": "fab fa-aws" },
+        { "name": "Docker", "icon": "fab fa-docker" },
+        { "name": "Kubernetes", "icon": "fas fa-dharmachakra" },
+        { "name": "Terraform", "icon": "fas fa-code-branch" },
+        { "name": "GitHub Actions", "icon": "fab fa-github" },
+        { "name": "Vercel", "icon": "fas fa-bolt" },
+        { "name": "Nginx", "icon": "fas fa-server" }
+      ]
+    },
+    {
+      "name": "Databases",
+      "icon": "fas fa-database",
+      "items": [
+        { "name": "PostgreSQL", "icon": "fas fa-database" },
+        { "name": "MongoDB", "icon": "fas fa-leaf" },
+        { "name": "Redis", "icon": "fas fa-memory" },
+        { "name": "Supabase", "icon": "fas fa-bolt" },
+        { "name": "Firebase", "icon": "fas fa-fire" },
+        { "name": "Elasticsearch", "icon": "fas fa-search" },
+        { "name": "DynamoDB", "icon": "fab fa-aws" }
+      ]
+    },
+    {
+      "name": "Tools & More",
+      "icon": "fas fa-tools",
+      "items": [
+        { "name": "Git", "icon": "fab fa-git-alt" },
+        { "name": "VS Code", "icon": "fas fa-code" },
+        { "name": "Figma", "icon": "fab fa-figma" },
+        { "name": "Jest", "icon": "fas fa-vial" },
+        { "name": "Cypress", "icon": "fas fa-vial" },
+        { "name": "Webpack", "icon": "fas fa-cube" },
+        { "name": "Linux", "icon": "fab fa-linux" },
+        { "name": "Jira", "icon": "fas fa-tasks" }
+      ]
+    },
+    {
+      "name": "Architecture",
+      "icon": "fas fa-sitemap",
+      "isHighlight": true,
+      "items": [
+        { "name": "Microservices", "icon": "fas fa-cubes" },
+        { "name": "Event-Driven", "icon": "fas fa-exchange-alt" },
+        { "name": "Serverless", "icon": "fas fa-cloud" },
+        { "name": "Domain-Driven", "icon": "fas fa-layer-group" },
+        { "name": "CQRS", "icon": "fas fa-route" }
+      ]
+    },
+    {
+      "name": "Methodologies",
+      "icon": "fas fa-users-cog",
+      "isHighlight": true,
+      "items": [
+        { "name": "Agile/Scrum", "icon": "fas fa-sync-alt" },
+        { "name": "CI/CD", "icon": "fas fa-code-branch" },
+        { "name": "TDD", "icon": "fas fa-vial" },
+        { "name": "Code Review", "icon": "fas fa-search" }
+      ]
+    }
+  ]
+}

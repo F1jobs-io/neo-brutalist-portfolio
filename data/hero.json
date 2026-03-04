@@ -1,0 +1,71 @@
+{
+  "greeting": "Hi there!",
+  "name": "Alex Morgan",
+  "description": "Based in San Francisco, CA, I'm a Full-Stack Developer with a passion for building scalable web applications, designing intuitive user experiences, and architecting cloud-native solutions.",
+  "tagline": "Full-Stack Ninja",
+  "avatarUrl": "",
+  "socialLinks": [
+    { "icon": "fab fa-github", "url": "https://github.com/", "label": "GitHub" },
+    { "icon": "fab fa-linkedin", "url": "https://linkedin.com/in/", "label": "LinkedIn" },
+    { "icon": "fab fa-stack-overflow", "url": "https://stackoverflow.com/", "label": "Stack Overflow" }
+  ],
+  "techBadges": [
+    { "icon": "fab fa-react", "label": "React" },
+    { "icon": "fab fa-node-js", "label": "Node.js" },
+    { "icon": "fab fa-python", "label": "Python" },
+    { "icon": "fab fa-js", "label": "TypeScript" },
+    { "icon": "fab fa-docker", "label": "Docker" },
+    { "icon": "fab fa-aws", "label": "AWS" },
+    { "icon": "fab fa-html5", "label": "HTML5" },
+    { "icon": "fab fa-css3", "label": "CSS3" }
+  ],
+  "terminalCommands": {
+    "about": {
+      "title": "About Me",
+      "content": "Full-stack developer with 5+ years of experience building scalable web applications and cloud-native systems.",
+      "highlights": [
+        "Building performant React and Node.js applications",
+        "Designing cloud-native architectures on AWS",
+        "Passionate about clean code and developer experience"
+      ]
+    },
+    "skills": [
+      "TypeScript", "Python", "JavaScript", "React", "Node.js", "Express",
+      "PostgreSQL", "MongoDB", "Redis", "Docker", "Kubernetes", "AWS",
+      "GraphQL", "REST APIs", "Git", "CI/CD"
+    ],
+    "experience": [
+      {
+        "company": "TechCorp Inc.",
+        "title": "Senior Full-Stack Developer",
+        "period": "2022 - Present",
+        "location": "San Francisco, CA"
+      },
+      {
+        "company": "StartupXYZ",
+        "title": "Full-Stack Developer",
+        "period": "2020 - 2022",
+        "location": "Remote"
+      },
+      {
+        "company": "Digital Agency Co.",
+        "title": "Junior Developer",
+        "period": "2019 - 2020",
+        "location": "New York, NY"
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.S. in Computer Science",
+        "institution": "State University",
+        "period": "2015 - 2019"
+      }
+    ],
+    "contact": {
+      "email": "alex@example.com",
+      "website": "https://alexmorgan.dev",
+      "github": "github.com/alexmorgan",
+      "linkedin": "linkedin.com/in/alexmorgan"
+    }
+  }
+}
